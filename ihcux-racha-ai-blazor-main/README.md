@@ -1,8 +1,7 @@
 # RachaAí Dashboard - Blazor
 
-## 👥 Integrantes
 
-- Fábio Henrique Zanini Ferreira  
+- Cauã Mendes 
 
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS)  
 **Instituição:** Centro Universitário UNA – Belo Horizonte  
